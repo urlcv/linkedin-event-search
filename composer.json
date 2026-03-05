@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/linkedin-event-search",
+    "description": "X-ray style Google search URLs for LinkedIn events and posts — find speaking opportunities and CFPs.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["linkedin", "events", "speaking", "x-ray", "search", "cfp", "conferences"],
+    "homepage": "https://urlcv.com/tools/linkedin-event-search",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\LinkedInEventSearch\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\LinkedInEventSearch\\Laravel\\LinkedInEventSearchServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
