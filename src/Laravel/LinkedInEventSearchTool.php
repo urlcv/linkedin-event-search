@@ -7,7 +7,7 @@ namespace URLCV\LinkedInEventSearch\Laravel;
 use App\Tools\Contracts\ToolInterface;
 
 /**
- * Laravel tool adapter for LinkedIn Event & Speaker X-Ray Search.
+ * Laravel tool adapter for Event Search (x-ray style Google search URLs).
  *
  * Frontend-only tool — builds Google search URLs (site:linkedin.com/events and
  * site:linkedin.com) for finding events and posts about speaking opportunities.
@@ -21,7 +21,7 @@ class LinkedInEventSearchTool implements ToolInterface
 
     public function name(): string
     {
-        return 'Event & Speaker Search';
+        return 'Event Search';
     }
 
     public function summary(): string
@@ -32,7 +32,7 @@ class LinkedInEventSearchTool implements ToolInterface
     public function descriptionMd(): ?string
     {
         return <<<'MD'
-## Event & Speaker Search
+## Event Search
 
 Use **x-ray search** (Google’s `site:` operator) to find events and speaking opportunities across multiple platforms.
 

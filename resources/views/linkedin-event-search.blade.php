@@ -1,5 +1,5 @@
 {{--
-  Event & Speaker Search — x-ray style Google search URL builder.
+  Event Search — x-ray style Google search URL builder.
   Tab 1: Meetups & more (primary)   Tab 2: LinkedIn events   Tab 3: LinkedIn posts (CFP)
 --}}
 <div x-data="linkedInEventSearch()" class="space-y-6">

@@ -7,7 +7,7 @@ namespace URLCV\LinkedInEventSearch\Laravel;
 use Illuminate\Support\ServiceProvider;
 
 /**
- * Laravel service provider for the LinkedIn Event & Speaker Search package.
+ * Laravel service provider for the Event Search package.
  *
  * Loads Blade views for frontend Alpine.js integration.
  */
